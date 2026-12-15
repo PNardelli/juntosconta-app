@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/juntosconta-app/sw.js', { scope: '/juntosconta-app/' })})}

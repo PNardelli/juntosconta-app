@@ -2,8 +2,8 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// Ajuste 'base' para '/juntosconta/' se publicar em subpasta no GitHub Pages (ou mantenha './')
 export default defineConfig({
+  base: '/juntosconta-app/',
   plugins: [
     vue(),
     VitePWA({
@@ -17,22 +17,12 @@ export default defineConfig({
         background_color: '#020617',
         display: 'standalone',
         orientation: 'portrait-primary',
-        start_url: './',
+        start_url: '/juntosconta-app/',
         icons: [
-          {
-            src: 'icons/icon-192.png',
-            sizes: '192x192',
-            type: 'image/png'
-          },
-          {
-            src: 'icons/icon-512.png',
-            sizes: '512x512',
-            type: 'image/png',
-            purpose: 'any maskable'
-          }
+          { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }
         ]
       }
     })
-  ],
-  base: './'
+  ]
 })
